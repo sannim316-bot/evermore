@@ -58,7 +58,7 @@ export default function About() {
       <section className="card about-note">
         <h2>Your data stays with you</h2>
         <p className="muted">
-          Lagos Life has no accounts and no servers. Your name, points, streak and
+          Impactra has no accounts and no servers. Your name, points, streak and
           moments are stored only on this device, and we don't collect them.
         </p>
       </section>
@@ -99,7 +99,7 @@ export default function About() {
         )}
       </section>
 
-      <p className="muted small center">Lagos Life v{APP_VERSION} · © 2026 Lagos Life</p>
+      <p className="muted small center">Impactra v{APP_VERSION} · © 2026 Impactra</p>
     </>
   );
 }

@@ -16,8 +16,9 @@ export default function Welcome() {
       <div className="glow glow-a" />
       <div className="glow glow-b" />
       <form className="welcome-inner" onSubmit={submit}>
+        <img className="welcome-mark" src="/impactra-mark.png" alt="" width="88" height="70" />
         <div className="logo logo-lg">
-          Lagos Life<span>.</span>
+          Impactra<span>.</span>
         </div>
         <h1 id="welcome-title">Keep showing up.</h1>
         <p className="welcome-lead">
